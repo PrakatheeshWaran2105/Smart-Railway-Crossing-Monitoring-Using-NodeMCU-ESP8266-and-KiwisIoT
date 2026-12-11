@@ -1,0 +1,2 @@
+# Smart-Railway-Crossing-Monitoring-Using-NodeMCU-ESP8266-and-KiwisIoT
+The Smart Railway Crossing Monitoring System is an IoT-based project designed to automate railway crossing barrier operations using a NodeMCU ESP8266. It uses two IR obstacle sensors to detect train movement, an SG90 servo motor to control the railway barrier, LEDs to indicate crossing status, and an active buzzer to provide an alert.
